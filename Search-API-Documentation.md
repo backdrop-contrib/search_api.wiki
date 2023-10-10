@@ -200,12 +200,12 @@ default is 15 seconds.
 
 ## Information for developers
 
-### NOTE:
+### Making new entities searchable
 
 For modules providing new entities: In order for your entities to become
 searchable with the Search API, your module will need to implement
 `hook_entity_property_info()` in addition to the normal `hook_entity_info()`.
-`hook_entity_property_info()` is documented in the entity module.
+`hook_entity_property_info()` is documented in the [entity_plus](https://backdropcms.org/project/entity_plus) module.
 For making certain non-entities searchable, see "Item type" below.
 For custom field types to be available for indexing, provide a
 "property_type" key in `hook_field_info()`, and optionally a callback at the
